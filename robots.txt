@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ligrimp-lang.github.io/timetosurface-site/sitemap.xml
+Sitemap: https://diver.today/timetosurface-site/sitemap.xml
