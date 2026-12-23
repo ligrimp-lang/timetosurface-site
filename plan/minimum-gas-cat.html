@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Minimum gas, C &times; A &times; T, for 45 m / 25 min on 21/35 — Tech Dive Planner</title>
-<meta name="description" content="The minimum-gas formula, C x A x T, worked for the reference technical dive: 45 m for 25 minutes on 21/35 with EAN50, twin steel 12s.">
+<meta name="description" content="How to calculate minimum gas with C × A × T for a 45 m dive with 25 minutes of bottom time on 21/35 with EAN50.">
 <link rel="canonical" href="https://diver.today/timetosurface-site/plan/minimum-gas-cat.html">
 <meta name="apple-itunes-app" content="app-id=6803187271">
 <link rel="stylesheet" href="../style.css?v=20261222">
@@ -15,43 +15,36 @@
 
 <header>
   <h1>Minimum gas: C &times; A &times; T</h1>
-  <p>Tech Dive Planner — technical dive planner &amp; decompression calculator</p>
+  <p>An example dive in Tech Dive Planner</p>
 </header>
 
-<p>Minimum gas is the volume two divers on one back-gas supply need to leave the deepest
-point and reach the first decompression gas, going up at 3 m/min. The formula is
-<strong>C &times; A &times; T</strong>.</p>
+<p>Minimum gas is what two divers need to go up on one back gas supply at 3 m/min, from the deepest point to the first deco gas. You calculate it with <strong>C &times; A &times; T</strong>.</p>
 
-<h2>Worked for the reference dive</h2>
+<h2>Step by step</h2>
 
 <p>45 m for 25 minutes on 21/35, EAN50 deco gas, twin steel 12s:</p>
 
 <ul>
-  <li><strong>C — team consumption: 40 L/min</strong> (two divers sharing one supply,
-  20 L/min each).</li>
-  <li><strong>A — mean absolute pressure over the ascent to the gas switch: 4.3
-  bar.</strong></li>
-  <li><strong>T — minutes from 45 m to EAN50 at 21 m:</strong> 1 to sort out the problem, 8 going up, 1 for the gas switch, 10 in all.</li>
+  <li><strong>C, consumption of both divers: 40 L/min</strong>, 20 L/min each.</li>
+  <li><strong>A, average pressure on the way up to the gas switch: 4.3 bar.</strong></li>
+  <li><strong>T, time from 45 m to EAN50 at 21 m: 10 minutes.</strong> 1 to sort out the problem, 8 going up and 1 for the gas switch.</li>
   <li><strong>C &times; A &times; T = 40 &times; 4.3 &times; 10 = 1,720 litres.</strong></li>
   <li>In the twin steel 12s that is 72 bar, rounded up to 80.</li>
 </ul>
 
-<p>Add what the dive itself costs to breathe (120 bar on this profile) and the required
-fill for the back gas comes to 200 bar, inside the twinset's 232 bar rating.</p>
+<p>The dive itself uses 120 bar. Add the 80 bar of minimum gas and you need 200 bar of back gas at the start.</p>
 
-<h2>Inputs used</h2>
+<h2>The dive</h2>
 
 <ul>
   <li>Depth: 45 m, bottom time: 25 minutes</li>
   <li>Bottom gas: 21/35, deco gas: EAN50 switching at 21 m</li>
   <li>Back gas: twin steel 12 L (24 L water volume, 232 bar)</li>
   <li>SCR: 20 L/min per diver</li>
-  <li>Gradient factors: 20/85 (the app's default)</li>
+  <li>Gradient factors: 20/85 (default)</li>
 </ul>
 
-<p>The way up is counted to the gas switch, where each diver has deco gas to breathe. On a dive with no deco gas it is counted to the surface.</p>
-
-<p>Your training, your gauge and your computer decide the dive.</p>
+<p>From the gas switch up, each diver breathes their own deco gas. Without a deco gas, minimum gas goes all the way to the surface.</p>
 
 <footer>
   <p>&copy; 2026 Rustam Ismailov</p>
